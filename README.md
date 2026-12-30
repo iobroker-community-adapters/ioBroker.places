@@ -116,8 +116,7 @@ The implementation is partly based on dschaedls [ioBroker.geofency](https://gith
     ### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
-- (copilot) Adapter requires node.js >= 22.19.0 now
-- (copilot) Adapter requires node.js >= 22 now
+- (copilot) Adapter requires node.js >= 22.22.2 now
 
 ### 1.4.0 (2026-03-24)
 - (copilot) Adapter requires admin >= 7.7.22 now
